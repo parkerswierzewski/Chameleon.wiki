@@ -12,4 +12,4 @@ Server,Protocol,Port,Username,Password
 ```
 If you have a spreadsheet program on your computer you may want to open this file in there instead. The results will be displayed in a cleaner format than in a text editor.
 
-results.csv is broken into five different columns.Every time you run `chameleon.py` the results will continue to append to the results.csv file as long as it exists. After you are finished with Chameleon and the results, it's recommended you remove the file or if you want to save the results, rename the file and/or store it somewhere else.
+results.csv is broken into five different columns. Every time you run `chameleon.py` the results will continue to append to the results.csv file as long as it exists. After you are finished with Chameleon and the results, it's recommended you remove the file or if you want to save the results, rename the file and/or store it somewhere else.
